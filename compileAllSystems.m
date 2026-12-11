@@ -138,7 +138,7 @@ cfRCn2 = [cfRCn2, tempRCn2];
 clearvars cutoffLoca
 
 %fluvial
-load ("cutoffAllRivers5.mat")
+load ("cutoffAllRivers6.mat")
 temp = cutoffLoca;
 tempSinu1 = [temp.sinu1];
 Sinu1 = [Sinu1,tempSinu1];
